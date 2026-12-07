@@ -1,4 +1,3 @@
-# Proyecto-ICFES
 # La red escolar de Bogotá: desempeño en Saber 11 frente a la geografía de la delincuencia
 
 **Laura A. Pulecio Barbosa · Juan C. Quintero Vasquez**
@@ -16,10 +15,6 @@ Introducción a la Sociofísica · Universidad Nacional de Colombia · 2026
 El clustering local no se asocia con el puntaje (ρ ≈ 0). Lo que importa es *con quién* está conectado un colegio, no *qué tan agrupado* está. Las comunidades de la red explican el 22 % (oficial) y el 14 % (no oficial) de la varianza del puntaje, frente a un 5 % y un 2 % esperados por azar.
 
 **2. La homofilia tiene una escala característica.** En los colegios oficiales, la asortatividad alcanza su máximo en r ≈ 1.5 km, cerca del umbral de percolación. En los no oficiales es de muy corto alcance.
-
-<p align="center">
-  <img src="figures/colegios/barrido_radio.png" width="90%">
-</p>
 
 **3. Los clústeres de bajo desempeño coinciden con los puntos calientes del delito.** Los colegios con un sector caliente (Getis–Ord Gi*) a ≤ 1.5 km obtienen 16 puntos menos (no oficiales, δ de Cliff = −0.32) y 5 puntos menos (oficiales, δ = −0.21). Los clústeres LISA Bajo-Bajo tienen alrededor una densidad de incidentes 4 veces (no oficial) y 1.5 veces (oficial) mayor que los Alto-Alto.
 
