@@ -1,11 +1,14 @@
-networkx
-matplotlib
 numpy
-scipy
 pandas
-scikit-learn
-pathlib
+matplotlib
 seaborn
+geopandas
+shapely
+networkx>=3.0
+scikit-learn
+scipy
+jupyter
+
 
 
 
